@@ -1,0 +1,12 @@
+# Entorno de desarrollo (PyCharm / IntelliJ)
+.idea/
+
+# Archivos temporales y caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales (si usas venv)
+venv/
+.venv/
